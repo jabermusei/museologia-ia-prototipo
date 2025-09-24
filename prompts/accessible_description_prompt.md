@@ -1,0 +1,1 @@
+Descreva esta obra de arte para uma pessoa com deficiência visual. Comece com uma visão geral da cena ou composição. Detalhe os elementos principais, suas posições e interações. Descreva a paleta de cores, a luz, a textura e o estilo das pinceladas. Conclua com o clima ou a emoção geral que a obra transmite
